@@ -1,4 +1,6 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# NextAuth.js in Next.js 14: Complete Authentication Guide
+
+Read the full tutorial [here]().
 
 ## Getting Started
 
