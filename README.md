@@ -1,6 +1,6 @@
 # NextAuth.js in Next.js 14: Complete Authentication Guide
 
-Read the full tutorial [here]().
+Read the full tutorial [here](https://www.djamware.com/post/693c24bbf706092e50ed9479/nextauthjs-in-nextjs-14-complete-authentication-guide).
 
 ## Getting Started
 
